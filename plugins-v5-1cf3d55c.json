@@ -24,7 +24,7 @@
   {
     "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/CnoTo.cs3",
     "status": 1,
-    "version": 11,
+    "version": 12,
     "apiVersion": 1,
     "name": "Cno.to",
     "internalName": "CnoToProvider",
@@ -39,7 +39,7 @@
     ],
     "language": "en",
     "iconUrl": "https://beta.cno.to/icons/apple-touch-icon.png",
-    "fileSize": 40750,
-    "fileHash": "sha256-ac47563d930e4698697c589244cad0af80427381e41679038237294d7ac0ab7e"
+    "fileSize": 46618,
+    "fileHash": "sha256-57b438ae69ef4859cdd35719b1de71fe5f33a3f99f4b3c68ca1b975157a47dd4"
   }
 ]
