@@ -2,7 +2,7 @@
   {
     "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/FliCx.cs3",
     "status": 1,
-    "version": 3,
+    "version": 4,
     "apiVersion": 1,
     "name": "Fli.cx",
     "internalName": "FliCxProvider",
@@ -18,7 +18,7 @@
     ],
     "language": "en",
     "iconUrl": "https://fli.cx/favicon.ico",
-    "fileSize": 44969,
-    "fileHash": "sha256-06e1bea0d44d84416e145c400bf19a17aa7b1b557c20e6086600a2ef15dfe99a"
+    "fileSize": 44684,
+    "fileHash": "sha256-e39e41a8aab684d86b879c60f64b70a19a065f69bca61691084e30775981e861"
   }
 ]
