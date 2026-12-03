@@ -1,0 +1,9 @@
+{
+  "country": "us",
+  "generatedAt": null,
+  "services": {
+    "netflix": { "movies": [], "series": [] },
+    "prime": { "movies": [], "series": [] },
+    "apple": { "movies": [], "series": [] }
+  }
+}
