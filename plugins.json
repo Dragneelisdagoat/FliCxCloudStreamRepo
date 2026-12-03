@@ -1,22 +1,25 @@
-{
-  "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/FliCx.cs3",
-  "status": 1,
-  "version": 1,
-  "apiVersion": 1,
-  "name": "Fli.cx",
-  "internalName": "FliCxProvider",
-  "authors": [
-    "Codex"
-  ],
-  "description": "Browse and play available Fli.cx movie, TV, and anime sources in CloudStream.",
-  "repositoryUrl": "https://github.com/Dragneelisdagoat/FliCxCloudStreamRepo",
-  "tvTypes": [
-    "Movie",
-    "TvSeries",
-    "Anime"
-  ],
-  "language": "en",
-  "iconUrl": "https://fli.cx/favicon.ico",
-  "fileSize": 36357,
-  "fileHash": "sha256-65cd098f669c4c50737398a678a8ef8e7892946da48b018e981a5935b5a84489"
-}
+[
+  {
+    "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/FliCx.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "Fli.cx",
+    "internalName": "FliCxProvider",
+    "authors": [
+      "Codex"
+    ],
+    "description": "Browse and play available Fli.cx movie, TV, and anime sources in CloudStream.",
+    "repositoryUrl": "https://github.com/Dragneelisdagoat/FliCxCloudStreamRepo",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "language": "en",
+    "iconUrl": "https://fli.cx/favicon.ico",
+    "fileSize": 36357,
+    "fileHash": "sha256-65cd098f669c4c50737398a678a8ef8e7892946da48b018e981a5935b5a84489"
+  }
+]
+
