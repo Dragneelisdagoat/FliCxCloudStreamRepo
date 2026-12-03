@@ -24,14 +24,14 @@
   {
     "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/CnoTo.cs3",
     "status": 1,
-    "version": 3,
+    "version": 4,
     "apiVersion": 1,
     "name": "Cno.to",
     "internalName": "CnoToProvider",
     "authors": [
       "Exortal"
     ],
-    "description": "Cno.to movies and TV with fast episode loading, first-party HLS, player fallbacks, and subtitles.",
+    "description": "Cno.to movies, TV, top IMDb, Netflix, Prime Video, and Apple TV with first-party HLS and subtitles.",
     "repositoryUrl": "https://github.com/Dragneelisdagoat/FliCxCloudStreamRepo",
     "tvTypes": [
       "Movie",
@@ -39,7 +39,7 @@
     ],
     "language": "en",
     "iconUrl": "https://beta.cno.to/icons/apple-touch-icon.png",
-    "fileSize": 34315,
-    "fileHash": "sha256-5bc4d9db48a06d728be26e609a60bb30ba45ce184491f2bfd6cfd45951f3d5da"
+    "fileSize": 36834,
+    "fileHash": "sha256-da18093f05c0eb8c285de9e48a5fe5396a23c35365e6937269af055fdb12594f"
   }
 ]
