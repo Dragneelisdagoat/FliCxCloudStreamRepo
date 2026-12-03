@@ -2,7 +2,7 @@ param(
     [Parameter(Mandatory=$true)][string]$GitHubOwner,
     [string]$RepositoryName = "FliCxCloudStreamRepo",
     [string]$Branch = "main",
-    [int]$PluginVersion = 5
+    [int]$PluginVersion = 6
 )
 $ErrorActionPreference = "Stop"
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
