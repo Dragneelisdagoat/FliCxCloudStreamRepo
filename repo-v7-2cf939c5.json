@@ -1,0 +1,9 @@
+{
+  "name": "Exortal",
+  "description": "CloudStream extensions by Exortal",
+  "manifestVersion": 1,
+  "iconUrl": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/assets/exortal-logo.jpg",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/plugins.json"
+  ]
+}

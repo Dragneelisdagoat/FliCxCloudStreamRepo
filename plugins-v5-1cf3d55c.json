@@ -1,13 +1,13 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/FliCx-v5-1cf3d55c.cs3",
+    "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/FliCx.cs3",
     "status": 1,
-    "version": 5,
+    "version": 7,
     "apiVersion": 1,
     "name": "Fli.cx",
     "internalName": "FliCxProvider",
     "authors": [
-      "Codex"
+      "Exortal"
     ],
     "description": "Browse and play available Fli.cx movie, TV, and anime sources in CloudStream.",
     "repositoryUrl": "https://github.com/Dragneelisdagoat/FliCxCloudStreamRepo",
@@ -18,7 +18,7 @@
     ],
     "language": "en",
     "iconUrl": "https://fli.cx/favicon.ico",
-    "fileSize": 44994,
-    "fileHash": "sha256-1cf3d55c80eb835601311714140e3ea8b3dcab2a9367dd5e720f785d13ec93ce"
+    "fileSize": 47487,
+    "fileHash": "sha256-2cf939c53abd8930a57742c010dabd0dbb2207c05746a98e8113417543c3d082"
   }
 ]

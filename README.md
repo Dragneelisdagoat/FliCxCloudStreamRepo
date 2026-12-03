@@ -1,10 +1,10 @@
-# Fli.cx CloudStream repository
+# Exortal CloudStream repository
 
-CloudStream extension package for Fli.cx.
+Fli.cx movie, TV, and anime extension maintained by Exortal.
 
 Add this repository in CloudStream:
-`https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/repo-v6-2beacfbe.json`
+`https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/repo.json`
 
-The GitHub repository must be public for CloudStream to fetch the manifests and plugin package. The package manifest includes the download URL, SHA-256 hash, and size.
+The repository uses stable `repo.json`, `plugins.json`, and `FliCx.cs3` URLs. New package commits automatically refresh the version, size, and SHA-256 metadata through GitHub Actions. CloudStream can then discover and install the newer version without changing the repository URL.
 
-Current package: `FliCx-v6-2beacfbe.cs3` (also mirrored at `FliCx.cs3`). The repository manifests use a versioned package URL and SHA-256 checksum.
+Enable automatic extension updates in CloudStream for background upgrades. CloudStream caches repository manifests for up to 15 minutes, so a new release may take that long to appear.

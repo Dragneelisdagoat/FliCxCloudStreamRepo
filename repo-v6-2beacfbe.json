@@ -1,9 +1,9 @@
 {
-  "name": "Fli.cx CloudStream",
-  "description": "Fli.cx movie, TV, anime, subtitle, and available-quality extension",
+  "name": "Exortal",
+  "description": "CloudStream extensions by Exortal",
   "manifestVersion": 1,
-  "iconUrl": "https://fli.cx/favicon.ico",
+  "iconUrl": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/assets/exortal-logo.jpg",
   "pluginLists": [
-    "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/plugins-v6-2beacfbe.json"
+    "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/plugins.json"
   ]
 }

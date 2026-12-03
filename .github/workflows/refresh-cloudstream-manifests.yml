@@ -1,0 +1,83 @@
+name: Refresh CloudStream manifests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - FliCx.cs3
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-manifests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Update version, size, checksum, and live URLs
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+
+          owner, repository = os.environ["GITHUB_REPOSITORY"].split("/", 1)
+          branch = "main"
+          base = f"https://raw.githubusercontent.com/{owner}/{repository}/{branch}"
+          package_path = Path("FliCx.cs3")
+          package = package_path.read_bytes()
+          package_hash = hashlib.sha256(package).hexdigest()
+          package_size = len(package)
+
+          plugins_path = Path("plugins.json")
+          plugins = json.loads(plugins_path.read_text(encoding="utf-8"))
+          if not plugins:
+              raise SystemExit("plugins.json must contain the Fli.cx plugin entry")
+          plugin = plugins[0]
+          old_hash = str(plugin.get("fileHash", "")).removeprefix("sha256-").lower()
+          version = int(plugin.get("version", 0))
+          if old_hash != package_hash:
+              version += 1
+
+          plugin.update({
+              "url": f"{base}/FliCx.cs3",
+              "version": version,
+              "authors": ["Exortal"],
+              "fileSize": package_size,
+              "fileHash": f"sha256-{package_hash}",
+          })
+          repo_manifest = {
+              "name": "Exortal",
+              "description": "CloudStream extensions by Exortal",
+              "manifestVersion": 1,
+              "iconUrl": f"{base}/assets/exortal-logo.jpg",
+              "pluginLists": [f"{base}/plugins.json"],
+          }
+
+          def write_json(path: Path, value: object) -> None:
+              path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+          write_json(plugins_path, [plugin])
+          write_json(Path("repo.json"), repo_manifest)
+          for path in Path(".").glob("plugins-v*-*.json"):
+              write_json(path, [plugin])
+          for path in Path(".").glob("repo-v*-*.json"):
+              write_json(path, repo_manifest)
+          print(f"Published Fli.cx plugin metadata v{version}; sha256={package_hash}; bytes={package_size}")
+          PY
+
+      - name: Commit refreshed manifests
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add repo.json plugins.json repo-v*-*.json plugins-v*-*.json
+          if git diff --cached --quiet; then
+            echo "Manifests already match the current package."
+            exit 0
+          fi
+          git commit -m "Refresh CloudStream plugin manifests"
+          git push
