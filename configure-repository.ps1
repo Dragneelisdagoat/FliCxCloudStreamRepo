@@ -1,7 +1,8 @@
 param(
     [Parameter(Mandatory=$true)][string]$GitHubOwner,
     [string]$RepositoryName = "FliCxCloudStreamRepo",
-    [string]$Branch = "main"
+    [string]$Branch = "main",
+    [int]$PluginVersion = 5
 )
 $ErrorActionPreference = "Stop"
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
@@ -9,6 +10,8 @@ $base = "https://raw.githubusercontent.com/$GitHubOwner/$RepositoryName/$Branch"
 $pluginPath = Join-Path $root "FliCx.cs3"
 $pluginHash = (Get-FileHash -LiteralPath $pluginPath -Algorithm SHA256).Hash.ToLowerInvariant()
 $pluginSize = (Get-Item -LiteralPath $pluginPath).Length
+$pluginFileName = "FliCx-v$PluginVersion-$($pluginHash.Substring(0, 8)).cs3"
+Copy-Item -LiteralPath $pluginPath -Destination (Join-Path $root $pluginFileName) -Force
 $repoManifest = [ordered]@{
     name = "Fli.cx CloudStream"
     description = "Fli.cx movie, TV, anime, subtitle, and available-quality extension"
@@ -17,9 +20,9 @@ $repoManifest = [ordered]@{
     pluginLists = @("$base/plugins.json")
 }
 $plugin = [ordered]@{
-    url = "$base/FliCx.cs3"
+    url = "$base/$pluginFileName"
     status = 1
-    version = 5
+    version = $PluginVersion
     apiVersion = 1
     name = "Fli.cx"
     internalName = "FliCxProvider"
