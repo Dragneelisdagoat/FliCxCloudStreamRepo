@@ -31,7 +31,7 @@ $specs = @(
         package = "CnoTo.cs3"
         name = "Cno.to"
         internalName = "CnoToProvider"
-        description = "Cno.to movies, TV, top IMDb, Netflix, Prime Video, and Apple TV with first-party HLS and subtitles."
+        description = "Cno.to movies and TV with first screen recommendations, reliable episode playback, and subtitles."
         tvTypes = @("Movie", "TvSeries")
         iconUrl = "https://beta.cno.to/icons/apple-touch-icon.png"
     }
