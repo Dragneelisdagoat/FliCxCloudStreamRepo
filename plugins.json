@@ -20,5 +20,26 @@
     "iconUrl": "https://fli.cx/favicon.ico",
     "fileSize": 47907,
     "fileHash": "sha256-1259e07b58a402d3ff55530cff6cb11f720481bd1fbb6b898483716b5e52a44c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/CnoTo.cs3",
+    "status": 1,
+    "version": 2,
+    "apiVersion": 1,
+    "name": "Cno.to",
+    "internalName": "CnoToProvider",
+    "authors": [
+      "Exortal"
+    ],
+    "description": "Search Cno.to movies and TV, browse episodes, play first-party HLS with listed-player fallbacks, and load subtitles.",
+    "repositoryUrl": "https://github.com/Dragneelisdagoat/FliCxCloudStreamRepo",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "en",
+    "iconUrl": "https://beta.cno.to/icons/apple-touch-icon.png",
+    "fileSize": 32381,
+    "fileHash": "sha256-18af8e96215aa748714c35b4ee69aa92becb13786c62cb6df8b94d3024e93100"
   }
 ]
