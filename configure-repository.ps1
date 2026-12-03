@@ -23,7 +23,7 @@ $specs = @(
         package = "FliCx.cs3"
         name = "Fli.cx"
         internalName = "FliCxProvider"
-        description = "Browse and play available Fli.cx movie, TV, and anime sources in CloudStream."
+        description = "Fli.cx movies, TV, and anime with high-resolution artwork, ranked streams, and subtitles."
         tvTypes = @("Movie", "TvSeries", "Anime")
         iconUrl = "https://fli.cx/favicon.ico"
     },
@@ -31,7 +31,7 @@ $specs = @(
         package = "CnoTo.cs3"
         name = "Cno.to"
         internalName = "CnoToProvider"
-        description = "Search Cno.to movies and TV, browse episodes, play first-party HLS with listed-player fallbacks, and load subtitles."
+        description = "Cno.to movies and TV with fast episode loading, first-party HLS, player fallbacks, and subtitles."
         tvTypes = @("Movie", "TvSeries")
         iconUrl = "https://beta.cno.to/icons/apple-touch-icon.png"
     }
