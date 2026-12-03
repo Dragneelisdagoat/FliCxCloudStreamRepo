@@ -33,5 +33,6 @@ $plugin = [ordered]@{
     fileHash = "sha256-$pluginHash"
 }
 $repoManifest | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath (Join-Path $root "repo.json") -Encoding UTF8
-@($plugin) | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath (Join-Path $root "plugins.json") -Encoding UTF8
+(ConvertTo-Json -InputObject @($plugin) -Depth 8) | Set-Content -LiteralPath (Join-Path $root "plugins.json") -Encoding UTF8
 Write-Host "Add this repository in CloudStream: $base/repo.json"
+
