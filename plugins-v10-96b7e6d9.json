@@ -1,0 +1,45 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/FliCx.cs3",
+    "status": 1,
+    "version": 9,
+    "apiVersion": 1,
+    "name": "Fli.cx",
+    "internalName": "FliCxProvider",
+    "authors": [
+      "Exortal"
+    ],
+    "description": "Fli.cx movies, TV, and anime with high-resolution artwork, ranked streams, and subtitles.",
+    "repositoryUrl": "https://github.com/Dragneelisdagoat/FliCxCloudStreamRepo",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "language": "en",
+    "iconUrl": "https://fli.cx/favicon.ico",
+    "fileSize": 50752,
+    "fileHash": "sha256-f7433c0ae2386d7f56cc4dffc8bc67bcbd464ed1dbf4b8416437451cf97e2efd"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/CnoTo.cs3",
+    "status": 1,
+    "version": 10,
+    "apiVersion": 1,
+    "name": "Cno.to",
+    "internalName": "CnoToProvider",
+    "authors": [
+      "Exortal"
+    ],
+    "description": "Cno.to movies and TV with first screen recommendations, reliable episode playback, and subtitles.",
+    "repositoryUrl": "https://github.com/Dragneelisdagoat/FliCxCloudStreamRepo",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "en",
+    "iconUrl": "https://beta.cno.to/icons/apple-touch-icon.png",
+    "fileSize": 40735,
+    "fileHash": "sha256-96b7e6d98b6896e63b8f92a22a929704655692e4c31ab49379d456d6d8d07d2a"
+  }
+]
