@@ -45,7 +45,7 @@
   {
     "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/KotoPlay.cs3",
     "status": 1,
-    "version": 7,
+    "version": 8,
     "apiVersion": 1,
     "name": "KotoPlay",
     "internalName": "KotoPlayProvider",
@@ -60,7 +60,7 @@
     ],
     "language": "en",
     "iconUrl": "https://kotoplay.to/favicon.ico",
-    "fileSize": 65253,
-    "fileHash": "sha256-b923900f3ac752ca247ef37e4e9d5a7f7da42ec44aab2dbba2ecbe64bf7225a8"
+    "fileSize": 65637,
+    "fileHash": "sha256-4aeaad44ece4088df4c1d56d9f7e257caecae0322c805db4e216f9a458704e39"
   }
 ]
