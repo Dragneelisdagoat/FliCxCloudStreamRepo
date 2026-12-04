@@ -25,6 +25,7 @@ jobs:
           import hashlib
           import json
           import os
+          import re
           from pathlib import Path
           from urllib.parse import unquote, urlparse
 
@@ -36,17 +37,39 @@ jobs:
               raise SystemExit("plugins.json must contain at least one plugin")
 
           for plugin in plugins:
-              package_name = unquote(Path(urlparse(plugin["url"]).path).name)
+              current_name = unquote(Path(urlparse(plugin["url"]).path).name)
+              stem = Path(current_name).stem
+              stem = re.sub(r"-v\d+-[0-9a-fA-F]{8}$", "", stem)
+              versioned = []
+              pattern = re.compile(rf"{re.escape(stem)}-v(\d+)-([0-9a-fA-F]{{8}})\.cs3")
+              for candidate in Path(".").glob(f"{stem}-v*-*.cs3"):
+                  match = pattern.fullmatch(candidate.name)
+                  if match:
+                      versioned.append((int(match.group(1)), match.group(2).lower(), candidate))
+
+              package_version = None
+              filename_hash = None
+              if versioned:
+                  package_version, filename_hash, package_path = max(versioned, key=lambda item: (item[0], item[2].name))
+                  package_name = package_path.name
+              else:
+                  package_name = current_name
+                  package_path = Path(package_name)
+
               package_path = Path(package_name)
               if not package_path.is_file():
                   raise SystemExit(f"Plugin package is missing: {package_path}")
 
               package = package_path.read_bytes()
               package_hash = hashlib.sha256(package).hexdigest()
+              if filename_hash and filename_hash != package_hash[:8]:
+                  raise SystemExit(f"Package filename hash does not match its contents: {package_path}")
               old_hash = str(plugin.get("fileHash", "")).removeprefix("sha256-").lower()
               version = int(plugin.get("version", 0))
               if old_hash != package_hash:
-                  version = max(1, version + 1)
+                  version = max(1, version + 1, package_version or 0)
+              elif package_version is not None:
+                  version = max(version, package_version)
 
               plugin.update({
                   "url": f"{base}/{package_name}",
