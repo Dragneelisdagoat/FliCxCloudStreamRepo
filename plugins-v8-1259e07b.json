@@ -52,7 +52,7 @@
     "authors": [
       "Exortal"
     ],
-    "description": "KotoPlay anime series and movies with complete episode listings, subtitles, and playback server fallbacks.",
+    "description": "KotoPlay anime and movies with signed playback, subtitles, full descriptions, IMDb ratings, and season groups.",
     "repositoryUrl": "https://github.com/Dragneelisdagoat/FliCxCloudStreamRepo",
     "tvTypes": [
       "Anime",
