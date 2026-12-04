@@ -45,14 +45,14 @@
   {
     "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/KotoPlay.cs3",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "apiVersion": 1,
     "name": "KotoPlay",
     "internalName": "KotoPlayProvider",
     "authors": [
       "Exortal"
     ],
-    "description": "KotoPlay anime and movies with signed playback, subtitles, full descriptions, MyAnimeList ratings, and season groups.",
+    "description": "KotoPlay anime and movies with signed playback, browser fallback, subtitles, full descriptions, MyAnimeList ratings, and season groups.",
     "repositoryUrl": "https://github.com/Dragneelisdagoat/FliCxCloudStreamRepo",
     "tvTypes": [
       "Anime",
@@ -60,7 +60,7 @@
     ],
     "language": "en",
     "iconUrl": "https://kotoplay.to/favicon.ico",
-    "fileSize": 62861,
-    "fileHash": "sha256-511f8c772b0abaf0fecd4fe0092bad4015240239f8dfb575c335b8f41f891bf5"
+    "fileSize": 63114,
+    "fileHash": "sha256-a3902cd2104e282de2a7cd38ddd370843bc71543ea6c51c05a7970e607e304e1"
   }
 ]
