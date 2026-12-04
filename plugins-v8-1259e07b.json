@@ -43,9 +43,9 @@
     "fileHash": "sha256-57b438ae69ef4859cdd35719b1de71fe5f33a3f99f4b3c68ca1b975157a47dd4"
   },
   {
-    "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/KotoPlay-v15-8822beb2.cs3",
+    "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/KotoPlay-v16-3d7237fe.cs3",
     "status": 1,
-    "version": 15,
+    "version": 16,
     "apiVersion": 1,
     "name": "KotoPlay",
     "internalName": "KotoPlayProvider",
@@ -60,7 +60,7 @@
     ],
     "language": "en",
     "iconUrl": "https://kotoplay.to/favicon.ico",
-    "fileSize": 72129,
-    "fileHash": "sha256-8822beb251d463af17303c20447302bfd1da5ddbf55852d9377dc5ee27388b68"
+    "fileSize": 72237,
+    "fileHash": "sha256-3d7237fe28407aa2134ae39c764be0701e4dda7a20ad26f437326c39d1e68ee6"
   }
 ]
