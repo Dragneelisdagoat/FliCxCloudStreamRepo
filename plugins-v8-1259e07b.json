@@ -43,16 +43,16 @@
     "fileHash": "sha256-57b438ae69ef4859cdd35719b1de71fe5f33a3f99f4b3c68ca1b975157a47dd4"
   },
   {
-    "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/KotoPlay-v20-76b81b25.cs3",
+    "url": "https://raw.githubusercontent.com/Dragneelisdagoat/FliCxCloudStreamRepo/main/KotoPlay-v21-42048612.cs3",
     "status": 1,
-    "version": 20,
+    "version": 21,
     "apiVersion": 1,
     "name": "KotoPlay",
     "internalName": "KotoPlayProvider",
     "authors": [
       "Exortal"
     ],
-    "description": "KotoPlay anime and movies with browser-assisted playback, subtitles, richer descriptions, MyAnimeList ratings, and grouped seasons.",
+    "description": "KotoPlay anime and movies with subtitles, season grouping, duplicate filtering, expanded descriptions, and high-resolution artwork.",
     "repositoryUrl": "https://github.com/Dragneelisdagoat/FliCxCloudStreamRepo",
     "tvTypes": [
       "Anime",
@@ -60,7 +60,7 @@
     ],
     "language": "en",
     "iconUrl": "https://kotoplay.to/favicon.ico",
-    "fileSize": 76765,
-    "fileHash": "sha256-76b81b255eec352b5b79e21758fb7d622c0ebadb453700d282aa7c5ed85186ac"
+    "fileSize": 81333,
+    "fileHash": "sha256-4204861230f02e87c13d841afbfea118682785f973112ccb42c3fa4ac633a15e"
   }
 ]
