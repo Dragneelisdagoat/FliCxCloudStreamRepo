@@ -1,6 +1,6 @@
 {
   "country": "us",
-  "generatedAt": "2027-01-01T15:53:33Z",
+  "generatedAt": "2027-01-02T14:38:43Z",
   "services": {
     "netflix": {
       "movies": [
@@ -21,19 +21,19 @@
           "rank": 2
         },
         {
-          "id": 1837248,
+          "id": 1559982,
           "type": "movie",
-          "title": "Gabriel Iglesias: Lone Star Fluffy",
+          "title": "Give Me Some Sugah",
           "year": 2026,
-          "poster": "https://cdn.movieofthenight.com/show/28999241/poster/vertical/en/360.jpg?Expires=1845697056&Signature=MmszjiULJwt1VxgWYSkQ1FWgolHuY1zTYumS15yhMyXARckv~lrIpeuzqnvbmm3MONo4TgwziMv680HF9hhEBQDWRCDLMyUl9iVutLJxKsZjzxAllDc13N3Zn-4OxVqlSc8~nHnz8u7H-nOgZkCvSg0lJBeqKNuFnmoEOAEDQZBeuYWgzMiaMxKM737spgSkNTcs3PtwwxmJted3RzeK1CCIlprWb723U4C4E9iJM9ZxJ~8OelaXCqKtt57PI2LakVMbWfoMDmRJ7ib7cvCTlKfP7jeQExiXUdJ3r6QjKT~WY5CyKvfJJalFfYFYNxzjQ5p7I6OP-lgQymNGpeaL-g__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "poster": "https://cdn.movieofthenight.com/show/27304812/poster/vertical/en/360.jpg?Expires=1845558420&Signature=WZvmoEsqMLMixOPRJqyVV0JGtluhQqVrqNuLO3JyJTggSKdWeo24~~O9NMtIdb~Iz9TgrcldqauIj6bA5ymoeu1EqGXCfAKeJscTVZtCSt9txyiepu3IHeU5E3-xjtlzsh~BAGh-g~Qt-K3pcDdXQlacMPV5w8pXeBUQYGT5OfuWY13LTq-9-XCOCsRYaRRa2p1BOAMr7xCHCcTzYO~wYTxbMQ7cG0Af-arFH6WPSa9ijHjpcCBY997tTbrw~0oEy1Wx8eWTneRRyDDz9zsviToRto6cXBtlPQRWpYW4njS~FvSuIIy5wxWdoN~OHhvBvmIFYbgEq5fyVeZT9iubkA__&Key-Pair-Id=KK4HN3OO4AT5R",
           "rank": 3
         },
         {
-          "id": 360920,
+          "id": 1515392,
           "type": "movie",
-          "title": "The Grinch",
-          "year": 2018,
-          "poster": "https://cdn.movieofthenight.com/show/5794/poster/vertical/en/360.jpg?Expires=1844942779&Signature=ViML7Hy8T5KFihrwbLLM82KgXFnWoWosdRbwgmQs5wqQcDuf31O98jf8u4PUvl360HsazjwL7oDAqpXa41dWWzpyX19SnLtlu06g4oantfiGQ7imlqGwR5Z5L3TGZhK8XBru01k8nmxpR~u~RVaN880ZqdxRMQT8LQDSEls9WxkSNhF06qpIqh1ub6TsxXe2ok1bH0kHZCgvX883~6u35Q0YDsXKxJ7-shrAMJEV8cVuvI9s~aJjyp2629jOWeKElVBniYKOz0zxqylAhJQufh1t0ipWwncg-1v8BZIOZqJbA5zYFHXUkBa6I~jG9vKOTr~Qgxb-9clUVZKaa7I92w__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "title": "Bad Day",
+          "year": 2026,
+          "poster": "https://cdn.movieofthenight.com/show/26518654/poster/vertical/en/360.jpg?Expires=1845557695&Signature=iN1PsTa6B26xrEO~KdkwdvKcm-TJ8-8ScMgP-~07Z1vuiexrCR8Og9C7VZisxmebJFThcTX-lQXLybrhq39TJPPQLoRCzmYDRTH~KQ~c20YvnuZSvznTeubjosDlYzijqWg-uchIVMnB~W~rUsA0ifRB5rv4~w8Yt6tUI1S9lDfTKECt4n1u~rhC26~VFBjhyvpPpAJDvLs5Gwlmdz-Jh3lFaHXxD5NtB-qBjlaAaI0dEQCwgR0pzwvAgki7k2raJjXmt2E~yOIGrFeqd1odIoV~hGvnwUOkTnMakptQe97NUXL~VVJkAGfgxmSpHZ2Zi9RHgiHv3-hMOodoVetZkw__&Key-Pair-Id=KK4HN3OO4AT5R",
           "rank": 4
         },
         {
@@ -45,54 +45,62 @@
           "rank": 5
         },
         {
-          "id": 1559982,
+          "id": 360920,
           "type": "movie",
-          "title": "Give Me Some Sugah",
-          "year": 2026,
-          "poster": "https://cdn.movieofthenight.com/show/27304812/poster/vertical/en/360.jpg?Expires=1845558420&Signature=WZvmoEsqMLMixOPRJqyVV0JGtluhQqVrqNuLO3JyJTggSKdWeo24~~O9NMtIdb~Iz9TgrcldqauIj6bA5ymoeu1EqGXCfAKeJscTVZtCSt9txyiepu3IHeU5E3-xjtlzsh~BAGh-g~Qt-K3pcDdXQlacMPV5w8pXeBUQYGT5OfuWY13LTq-9-XCOCsRYaRRa2p1BOAMr7xCHCcTzYO~wYTxbMQ7cG0Af-arFH6WPSa9ijHjpcCBY997tTbrw~0oEy1Wx8eWTneRRyDDz9zsviToRto6cXBtlPQRWpYW4njS~FvSuIIy5wxWdoN~OHhvBvmIFYbgEq5fyVeZT9iubkA__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "title": "The Grinch",
+          "year": 2018,
+          "poster": "https://cdn.movieofthenight.com/show/5794/poster/vertical/en/360.jpg?Expires=1844942779&Signature=ViML7Hy8T5KFihrwbLLM82KgXFnWoWosdRbwgmQs5wqQcDuf31O98jf8u4PUvl360HsazjwL7oDAqpXa41dWWzpyX19SnLtlu06g4oantfiGQ7imlqGwR5Z5L3TGZhK8XBru01k8nmxpR~u~RVaN880ZqdxRMQT8LQDSEls9WxkSNhF06qpIqh1ub6TsxXe2ok1bH0kHZCgvX883~6u35Q0YDsXKxJ7-shrAMJEV8cVuvI9s~aJjyp2629jOWeKElVBniYKOz0zxqylAhJQufh1t0ipWwncg-1v8BZIOZqJbA5zYFHXUkBa6I~jG9vKOTr~Qgxb-9clUVZKaa7I92w__&Key-Pair-Id=KK4HN3OO4AT5R",
           "rank": 6
         },
         {
-          "id": 940009,
+          "id": 207703,
           "type": "movie",
-          "title": "Ray Gunn",
-          "year": 2026,
-          "poster": "https://cdn.movieofthenight.com/show/25372265/poster/vertical/en/360.jpg?Expires=1845558623&Signature=Mm2zdma-fh78IxrEpZ9irdnHtIV7vX5wM9ErcR47M9b6CRzhsA5BCixKv6mW95MBITGv3MvuTBV9Vy6Th813hL~Fc8x8aPPZ1prU6yAz1cQu31X7msNwEcWc-KB7H3EVZnryAzVIWDnuHIzMAPCcql6GZ3JEiY-peckEylBPcWqS8k1ZKuOciZ1DgV4C0PjaCnWUrAY3iGTa8HoQx72SkcmwUBmiMGtrfkxGEV-BQHesCGjszrzVaCjyQ9maNw2ihEetuTFm~FylcxcvEMbXIqZKNZOSiAGJbeZ02w4VimrPEr7Akw3anLXnf0SUgPW9mFo~MEOfnoaqEZFjEQ0f~A__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "title": "Kingsman: The Secret Service",
+          "year": 2015,
+          "poster": "https://cdn.movieofthenight.com/show/385/poster/vertical/en/360.jpg?Expires=1844942359&Signature=Ep6mBSITyy6-1f2uIQcUsp9M6YfWgC~zLv5HbWLuDf9EurN6iCzfxpLHn89TYhRMyqq2UqPCtJpahQgRfJN3yfoTZelMHrb1wkLsRTMXXueEp7uCm64psYcw-haD914M24FVSUKH7qKw~FUJXXrKyZTg~cvadj92b3EUSg0T9C-8wZVUFedX-mOduagWC-a2PJ4KKchGBu-mhKaHEm-mq2psqEtb2iJEBQhMP52r~bBuXFGW1Ira5mj0y3n153V7YjjmE4moLOOQxAGr2gX3atcfiBfk3WCgZCgufXxpWsM7bTYuzw74XiRrpnj2pG30qEZ51mgzDT~Z6neHL-PvvQ__&Key-Pair-Id=KK4HN3OO4AT5R",
           "rank": 7
         },
         {
-          "id": 1888314,
+          "id": 11836,
           "type": "movie",
-          "title": "Oz Pearlman: Magic of the Mind",
-          "year": 2026,
-          "poster": "https://cdn.movieofthenight.com/show/28892710/poster/vertical/en/360.jpg?Expires=1845581473&Signature=X9jQxax~YVADfgRG~k3rs7JZefeiS4BUXvF0EEN9hvSeProww3-C3j~IqPP3Pt9kYs9yuzpPH8V7GN-T5WebjmLv2lHI6lRtdS8jd-90zeaQzpVDXe-GLnHoq84kc8wAjkEQoW1bXWGRftgxFMe1ffh4osSH~lsgEBdPXqFemLJydhHB26kywDBNItLrVUeryPez6cWqRnqgUA1Jb78SoDKtdXebQJa6vL2uAyXN68KUaCHObvCB-Vni1Rs9cqrtCIw5ERCd36u7MfnEgYWebDjfLL5hHZivmxEBz3KTcZDgY~q8rq06Puzf3SIp2nDgGPpTeWiD6s8TDY-Y4CWdXQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "title": "The SpongeBob SquarePants Movie",
+          "year": 2004,
+          "poster": "https://cdn.movieofthenight.com/show/4884/poster/vertical/en/360.jpg?Expires=1845760109&Signature=WzFqOB53Zz53TvsIrN0d4omF3o0pL~3SQnMsBPQQH~BVVpDklGVboDObxgzvbSI6GKPvJy3rkRE9mJCuk~bJw~KBigGt1Bt9hr~0O16PXoMBI4nbrVOQHrw~GBRDNjYjajoIcaBCzSZKfgu8Ar6FhgCPSYGlPXweTiaLpgAUP3j-I8q8rJZvjKmFqkftfoadR~Mt7lmMgVZfa-AswXjeMx3-7FFQPIArrzMna5XXaRTfge97M5Qmf4QTbgY2g3ueQCo0ZqN0Q3sMntRygD-2DvMU5dIYeLIqGsZ9pzKXKHBjwe34QbQ0Abs7JssGQ6P0Rk9CX7zr1A~3sZTPwI~4HQ__&Key-Pair-Id=KK4HN3OO4AT5R",
           "rank": 8
         },
         {
-          "id": 1515392,
+          "id": 1893765,
           "type": "movie",
-          "title": "Bad Day",
+          "title": "Hasan vs Ronny",
           "year": 2026,
-          "poster": "https://cdn.movieofthenight.com/show/26518654/poster/vertical/en/360.jpg?Expires=1845557695&Signature=iN1PsTa6B26xrEO~KdkwdvKcm-TJ8-8ScMgP-~07Z1vuiexrCR8Og9C7VZisxmebJFThcTX-lQXLybrhq39TJPPQLoRCzmYDRTH~KQ~c20YvnuZSvznTeubjosDlYzijqWg-uchIVMnB~W~rUsA0ifRB5rv4~w8Yt6tUI1S9lDfTKECt4n1u~rhC26~VFBjhyvpPpAJDvLs5Gwlmdz-Jh3lFaHXxD5NtB-qBjlaAaI0dEQCwgR0pzwvAgki7k2raJjXmt2E~yOIGrFeqd1odIoV~hGvnwUOkTnMakptQe97NUXL~VVJkAGfgxmSpHZ2Zi9RHgiHv3-hMOodoVetZkw__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "poster": "https://cdn.movieofthenight.com/show/30172643/poster/vertical/en/360.jpg?Expires=1846160810&Signature=hMoU4vH-k8OeazD5HHeo9WanxXjjPZCqKdyDB-TAlRmkLunCwsVo1nnCvh8Hr~8pa9cDLpKwuQKlCW~z5DLdkLIMbnYApxZvwFX7PcYpu045p1QjZQw33zMvliMLK61f0zkveGcSvMqrX9m2nlnKH5CcfL6dRrnmQWMIGCMXFOAGFnAB4-9Dd756lxuS6tc9HTkr8SpLHfyBywD80UXW~oeIdBy8~O9GE2~oY6eeRuTQjKx0C1JFyyppXS-NSaeAGt9u0BbK1XnXUxyflhsFMANrG-HWR2ngccZRk-Q65yLuiy5KpfT1a0BYiReGWIDGVvJwCT-Tyqi0pmfVCkUglw__&Key-Pair-Id=KK4HN3OO4AT5R",
           "rank": 9
         },
         {
-          "id": 996347,
+          "id": 1837248,
           "type": "movie",
-          "title": "The Good Mother",
-          "year": 2023,
-          "poster": "https://cdn.movieofthenight.com/show/4798221/poster/vertical/en/360.jpg?Expires=1844942407&Signature=JMv06gAzbNufqnKaqmNXM-92uIeL3bFRfpuexQxWq7ADagwFwbYWU2rJ5TN6hbU2P0A-fyITyiLdKlUfkRZGEbwVMNaKrvu3m343FEUmnIS8r3YAyFiPl96CPECfvihzy1J5G2~fuAxCTA7Il5~pOSpVzxs10uhA8YRe~xQNzIDBdJQzYiJ9NZz6apdikikb9CEzrerl-08FxsCXGIWSh9AovGLCrLJGJt9rfz6TgPpaa9orhkOV7bd7gBbSMq5NBYpC7de4W0BEaMVtbwYGK4Ut3yiTjwetfwyLK1pgHUX9jjUEaBjQAySZgipZZ2iJTNB2E6ORv0JUn1ejyx2EXw__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "title": "Gabriel Iglesias: Lone Star Fluffy",
+          "year": 2026,
+          "poster": "https://cdn.movieofthenight.com/show/28999241/poster/vertical/en/360.jpg?Expires=1845697056&Signature=MmszjiULJwt1VxgWYSkQ1FWgolHuY1zTYumS15yhMyXARckv~lrIpeuzqnvbmm3MONo4TgwziMv680HF9hhEBQDWRCDLMyUl9iVutLJxKsZjzxAllDc13N3Zn-4OxVqlSc8~nHnz8u7H-nOgZkCvSg0lJBeqKNuFnmoEOAEDQZBeuYWgzMiaMxKM737spgSkNTcs3PtwwxmJted3RzeK1CCIlprWb723U4C4E9iJM9ZxJ~8OelaXCqKtt57PI2LakVMbWfoMDmRJ7ib7cvCTlKfP7jeQExiXUdJ3r6QjKT~WY5CyKvfJJalFfYFYNxzjQ5p7I6OP-lgQymNGpeaL-g__&Key-Pair-Id=KK4HN3OO4AT5R",
           "rank": 10
         }
       ],
       "series": [
+        {
+          "id": 249037,
+          "type": "series",
+          "title": "The Twin",
+          "year": 2027,
+          "poster": "https://cdn.movieofthenight.com/show/27319504/poster/vertical/en/360.jpg?Expires=1846165943&Signature=WwXLph1yPLa4XdlS5kRcUS0rgTludsKmOuwiZbXZoKDiOajUhM7botDw19IsPHrQ85kn5bqoGNhbQfxtz8bFbC-qG40cZOjJQCWtGhXKAJrUH4tNBjTeokUUtkSqBygVQ8H-sGXEoaLPmw-y8vmm0qfCNzpTPS9gG3PI0lbHMXr3fLLzBlvZjGhdnp-o11QU~K6SwzsS-RQ1iSussJGWu4oDZgBmWI3sFk1AXZZdigTO-rRqDA2wwwhNCmXnzOyi2RgQ7~xt4Q-uIFesHhM4L5OzN9JOW5oV6Upd-nLIrp8qX5jRHsRIL0-PbeKPnofRe7pv3UN5cGIxlMP6biOVDw__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "rank": 1
+        },
         {
           "id": 82596,
           "type": "series",
           "title": "Emily in Paris",
           "year": 2020,
           "poster": "https://cdn.movieofthenight.com/show/533/poster/vertical/en/360.jpg?Expires=1844942357&Signature=k5TyylX3FSfrnUvseb2SCdHakQ2IlHyvJx9s-Hl8Wti4mzcdhh7QrKvYT1of1gye7ughbC-ogM6rgLei1JDTquT8IawBlGj~5wKqTmBKoeFKg2teKyGd3iFP6ENIZPJBFkychvmsoc5FglUSjs7xPcQ7UtWJgJ8Lon1iJD5FBGmsHKFGIP1MKuGjYwqQgD3jUl~9RJ25UOyNAxvsXdlMVNajoc8Feih773B3CirrcAikY2csydnKnSz2urGBKHfZDYMyP8Q01h8-UNgFBPspba9jCfKTxHMgZi9I~2QislkcwiwRZP2vNADfpDAZRGjfgVrt5CWG4ujqcROZSt-rQQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 1
+          "rank": 2
         },
         {
           "id": 67384,
@@ -100,7 +108,15 @@
           "title": "Goliath",
           "year": 2016,
           "poster": "https://cdn.movieofthenight.com/show/996/poster/vertical/en/360.jpg?Expires=1845564910&Signature=ioPeURJXNg1COlm-5GAK7KEcbSQYArkDGmQnXX9RaFlK8BvFNkVjwXs9L0sB393DDRAt00UwzkXc74A903IG6ldamErzqXPFLORToXx5l6f9VZCzSj~3FpO9ToMZRwIgcBwX8NIO5FKWw9IatJWHvK5o1z5OWHIjX0RpkEKA61Wzn6YOIs-a9-FRwc-e4hFsBeBrsHASSu8SpQqAt31gxQyuUt0d9E3LNviUtX2HYDr973XpXnePyYnKsvI2PPr4lr1OfsuxBUX58aONdEi5g9d0SoEHnHdXaaDAJJbLSWGf6BjTuLJSN-S5953F7oor~dpiZ5wQ2BBLV124CBNYUw__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 2
+          "rank": 3
+        },
+        {
+          "id": 344580,
+          "type": "series",
+          "title": "Mark Rober's SCHOOLED!",
+          "year": 2027,
+          "poster": "https://cdn.movieofthenight.com/show/28673674/poster/vertical/en/360.jpg?Expires=1846166026&Signature=XNcGQxhLiHr-iyFj6QHpy0Q~eAjs~QwnMPU5oa2vwAjH~sazKvPLdreVTSxab-78EPkIE8WQlfSsV0LhsD6bRCV-YwUq4k5dfKtPWUGXuMTCqU4Nfj991jRYzoDBEYvE-U-B6GN84cylXwewmCElDcD8zFYCFeIvkkbKbX4GVBgxZcPNTuRdeUveSOEBUSc4VZ0kkvaXwe5Qg1DembOWNZkvMzthqSEOS2Jsp~3nGCv734Fn88-Tx0l5xABerhZy-EdYvWR8f-Cw3jIl~CJRpcbsmZN23pblPO4vIfZ2OVTHHtM8ap5peCGz2NdfYYdYDAUNxCpuvNIhU3E3RQ0xoA__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "rank": 4
         },
         {
           "id": 342511,
@@ -108,7 +124,7 @@
           "title": "Raising the Cannons",
           "year": 2026,
           "poster": "https://cdn.movieofthenight.com/show/28694386/poster/vertical/en/360.jpg?Expires=1845518675&Signature=fYvYzxfMEgfOnb3zllJoMQI~HV8yrKA5fGsjOcPV8EbNUvMfETFUNY2DHDzdNEVe8kEZAcdQpj26mKTbuKJpLubMkYVfDZKgfiRXy8bCJo~EgCngP1tFp3czlaGej8cb0XNyuNsYsotJeoia1F0EHzqHpLhuPmfVmb9sLRgOaw52SYO3zIFd5ThwvdWl28XGwmpYexP8rxwIqCPO~2nl3vr7SvI~i3ZgZvsYdLIfEEaFROSW-3O-rbjp29wetxMZHv-cn0CVx82DiuSPLFVOcPI3HE8wQLjSomPgyzkibsJsb4hBYMr6Fqn~3AuPY~N2vMQ0fbL~EicuTEEj3Dyxpw__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 3
+          "rank": 5
         },
         {
           "id": 270596,
@@ -116,22 +132,6 @@
           "title": "The Murder of JonBenét Ramsey",
           "year": 2026,
           "poster": "https://cdn.movieofthenight.com/show/26635370/poster/vertical/en/360.jpg?Expires=1845557733&Signature=I3m9xV1CeC3M05N5ZMEimYCPRk9EYlhav41zMOaN5Qu08jCf6YeBXx-Kurn45QsqkTWl6nEesJzj4XPz90RAV3c9oUb5AIOlZysrVKlktYyLK6oJdjcCRnrurFx3JKKJP1ijUHsLvIP9U25tP3M2G1IE2JOSjnNdNeVep8rWxMkkVJlPyiu1w1eMR59AxmFI7g-ABbB6bQhzuvhVeas7T746fg7a89Fl6oXQR-42OOQLI9wt8EmHs8DVEfssOccmVLN66HAoNZF5~zfXeOkgCmFozI6J21iWPO0pzKOYKl4qLDhmAKvOatjq9Yrq-ZApY6La9ZhChBOC1lBmgvSgAg__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 4
-        },
-        {
-          "id": 244447,
-          "type": "series",
-          "title": "The Hunting Wives",
-          "year": 2025,
-          "poster": "https://cdn.movieofthenight.com/show/20933204/poster/vertical/en/360.jpg?Expires=1844942482&Signature=Vpep0fNQqBebNk4eUqhfoB596OwVVRPWivKm2Kz6BxAk7NR9SDYEIkUMthfeaH4148KyausB86WTCXrveoGhqNo1vCG51BI1-EB~ibiPvscHYs7TbYaDMvpwJDb1KERdb6ZFRP55C5gS7i65sc~C8dlF9CbE-fOjZT8OMB2ph17WNeVdEthY2-BrIp5Gz4Wrj35fg3LCxrwFPWedAVSHmi5oiHrtTtsP9saflzSi1YZG8AyTqeBqI98ZhbL9DwuZb-~szs8vXCpWcX5beD740BWXTqrn1NvtOL9tKVxt~-0ExWW-DaSAOdl47uirbYxaBoU3X4Zr9JQE~NqjMQtqfg__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 5
-        },
-        {
-          "id": 124364,
-          "type": "series",
-          "title": "FROM",
-          "year": 2022,
-          "poster": "https://cdn.movieofthenight.com/show/1979/poster/vertical/en/360.jpg?Expires=1844942708&Signature=ddeueKj67EUn~LmVvMuPeJhHTaIPM0~Lzn7LL~uqt4fz7lav3XE-5iXsvpArNlVdptHx6UQ7rVv-S48A~AgmNLDuIoRQbaBaapvbC89uuDm4ML9So4UQbOGJoAwa~9kyiqtnzbpi2PI~hPyp21wk0BFmU8UW7fgyudr2hHl3arMjMLK8dPR9Xe1JrU7WsP5gNJ2CVRsyBt0Zn8mYBKc0i5YsIrAsnbtajq7BHZ3GB8TEh5KmgnEeleEIu6KuqLhClqrOZ09san2O72vO~53As4E4LOMOAQWEJMKYWPkvBM7-icbH7Y5WRUNGl1yR1mHcVfusvK5E96z8n9LATqeimw__&Key-Pair-Id=KK4HN3OO4AT5R",
           "rank": 6
         },
         {
@@ -313,20 +313,12 @@
     "apple": {
       "movies": [
         {
-          "id": 881211,
-          "type": "movie",
-          "title": "Snoopy Presents: For Auld Lang Syne",
-          "year": 2021,
-          "poster": "https://cdn.movieofthenight.com/show/110806/poster/vertical/en/360.jpg?Expires=1845093169&Signature=Qe46HYS29xE4qHlzrxQ6VH85B3jY~v-siriaLjvxIE087XzD6Yka17Ke678V-t1V1RB32SiMYRCJAO1i8dBeVoOHtSGBJkdKHxxxlmf7W8v~EL32Esw7aPRbJWlfqR94s5JrCCOCVMVzAeghsJ1PAWbEQZbBtGqKmWkqKpHEGjHl7NBFGwBxXeSdgOTrDRTANiB38g8-K-IlRRjOuuG1u9DZsiNmL7SC~OYp7S2S0Rjugu9ZVA-hVhzcMAmkobhranKM8cCqkFzo~lfp7wJ0uBQTDH7VKZLS73e9uAupmu3klpQwrQaMvsIN-g5MGFgjMCRuSnhgVvURQV2A-oj0SA__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 1
-        },
-        {
           "id": 1280115,
           "type": "movie",
           "title": "Way of the Warrior Kid",
           "year": 2026,
           "poster": "https://cdn.movieofthenight.com/show/24861292/poster/vertical/en/360.jpg?Expires=1845561302&Signature=dtCQZf6uu2qi~WN2gKTFmuKhh~-Krrb2hS3sKvE1B64V4RksbWHOzhJAqJF~6FNqstzPpc3tZMZrQiUHiumU5R7U5HEGi6O61i8LubSinQPUm3XHBRUBdaaHEDdRQuNL4fhYRx185BDVHsCxLEnbCX85tQw9D8I-UT~lErFl4lI1RItgUiFpAk3EKGHnDoad2t0A4-lCNZpcBYQfGxdzvSxeLvAd-IYV-KZ3uM0i6R36GOszVCzvqmyDyo0Mq9dD3VUxD2wSwVo2lx9zc-DN~9HWh46WCGsjENuPeoG2twHNIdSB13HfffwckYyzLiSc6olQeSG0YdcMf73N7C5Z~w__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 2
+          "rank": 1
         },
         {
           "id": 1137844,
@@ -334,15 +326,15 @@
           "title": "Mayday",
           "year": 2026,
           "poster": "https://cdn.movieofthenight.com/show/24861771/poster/vertical/en/360.jpg?Expires=1844942684&Signature=MLx8hhFhCosWy8ssKOfvOOxxUjWKMwo6tE3-1yG3LaKR7xWVBAfAOp1Oa8MTwuVkUi44qGVjE50~4RTZobB3qd~MjLxpuHBv-GQxgSr74XzrbyBnRQO79hEbk8RdSNlN7bWjoqR3UNT8XHxpkec-kQclu~TyNkcdHs98rxk7w1Y3LYn2oIo4UBgicM9Se7XvkdRcUXWbzjjMs9vjApclnJHYDvL~UJAOKZ4R7DHnngvG9Gq7sIHzutjPsofgFGi3PBFOzrM~lvoAxfvm26n5-r2MoXa65TOM5Ul1LapfRxW4OX7UnbaXIlMIN4S2ycm5lH96RIczIgZyY5hw9DcGDg__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 3
+          "rank": 2
         },
         {
-          "id": 51940,
+          "id": 881211,
           "type": "movie",
-          "title": "Happy New Year, Charlie Brown",
-          "year": 1986,
-          "poster": "https://cdn.movieofthenight.com/show/63374/poster/vertical/en/360.jpg?Expires=1845172260&Signature=bL96W8iSM9Y4fqCKgTKlpReDUx8E1ApOL9k7oXDidKhX8vO49QVZrjy4YL0NOt9qlxNJMnMjXjwRCESCB3Gshic0x3bEub1ZMW8ADYQxTcdCI8g1HJguD8ynaqZSKReB6bM8RZdigf6HUTiHOc6lqi-aE~qfyrlHsvHl3rN0AP6MLJTS2OJtg10USAy7riJyp5mJ3uQ-qZW8bwLTpi~rEcPhtAckSv1Bdt6r8Sl1cIqy743vBxNk4CPSaDN52JyOzB~TsI-ominZcEVk3o3rmN2HK0ScnqlA4eswKzaGXutwZV-j~ETGXxPuvb5qx7ps8jZHMNSRD7s~GHXaXM6Kng__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 4
+          "title": "Snoopy Presents: For Auld Lang Syne",
+          "year": 2021,
+          "poster": "https://cdn.movieofthenight.com/show/110806/poster/vertical/en/360.jpg?Expires=1845093169&Signature=Qe46HYS29xE4qHlzrxQ6VH85B3jY~v-siriaLjvxIE087XzD6Yka17Ke678V-t1V1RB32SiMYRCJAO1i8dBeVoOHtSGBJkdKHxxxlmf7W8v~EL32Esw7aPRbJWlfqR94s5JrCCOCVMVzAeghsJ1PAWbEQZbBtGqKmWkqKpHEGjHl7NBFGwBxXeSdgOTrDRTANiB38g8-K-IlRRjOuuG1u9DZsiNmL7SC~OYp7S2S0Rjugu9ZVA-hVhzcMAmkobhranKM8cCqkFzo~lfp7wJ0uBQTDH7VKZLS73e9uAupmu3klpQwrQaMvsIN-g5MGFgjMCRuSnhgVvURQV2A-oj0SA__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "rank": 3
         },
         {
           "id": 911430,
@@ -350,23 +342,7 @@
           "title": "F1",
           "year": 2025,
           "poster": "https://cdn.movieofthenight.com/show/14625870/poster/vertical/en/360.jpg?Expires=1844942876&Signature=eGKRzyoo31BvOjHjS~sfxg2ZRCJAfPQolC9Z99fk8cLz-tHI6gig44kCEwepTFTuIeLM~2ROmx2V5VQzb4MOnrDfD-LPfyqZiAfKY1nbyUc0q5KNDrWzfm6Aad1hCGkmxIgdrTrJjbzISRmYp2ZcGeRHRKLwzGvZV10DVc5csYwOFk~3ceErZA7ACUZ~fct6-3WpDvBOeN4L-VYcvt~lM-oFsfEDKvfG1LCh~AibXuPKLR1Jxw5zgZAG8whsC1PkiXve42TUd699Em1H2KRTZzJOGb3E8P9wlNOe~RftnrKPAfgtQegaCL4lwWclEIuWhSB~xAeSO9PNBJAs~80EGw__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 5
-        },
-        {
-          "id": 1780407,
-          "type": "movie",
-          "title": "Snoopy Presents: 12 Days of Snoopy",
-          "year": 2026,
-          "poster": "https://cdn.movieofthenight.com/show/27526845/poster/vertical/en/360.jpg?Expires=1844942874&Signature=SKgLk5Pqb4SHoERYmzsgWQZjsy37cib3o-bMN60hpiLnEM2AWNL1b1qtoAH5UJJ0pKQnzRuKUCDVeKdNr17dt-2e9CKTWaaJylxkIlD9Z5XcHp9JR3wpyckMpMr2T62vo~dj2yqDP9DmTz4hc1yvaYkBDCGnYK0RFJR8zlhMhKuC624KZRUIXSwU5~WABPL2jWm-1flhKounbA9vv5BtBszsRRmAZscwzYauDw2lmfLkmpKnJxqoHbTZVJbLhfiYAJB6AgQMgEPbIu4tgimiyTaK5ZyWowq7dOy6jJB06A6O8i0XzQZ2-CHmpitdZkcgYKO667vdtEplg0dI36qr6g__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 6
-        },
-        {
-          "id": 13187,
-          "type": "movie",
-          "title": "A Charlie Brown Christmas",
-          "year": 1965,
-          "poster": "https://cdn.movieofthenight.com/show/9276/poster/vertical/en/360.jpg?Expires=1844942498&Signature=gB3tSq03MP50YLYjREXytcLpHdk6kqVEclpW6vr9f8Gd26uxcDHvGSf3WKwjOPlCzE6kNjp-XH6hFJMl8EVe8Fe~lD8xP2J5jPOmTbW3Uxj-F1CRGQUR-3MAehGdNtbe2ZscTiDZt6ZRjrg2EEmrUubta0Jhs8fujI~uWFFr3RPkuEfDJINbPh8TnTZ~~EsyopS7hfsc-ygrl3zJAI0kY~-ws9NVTRKqJ-YM2ms0U1Af6Rxsh72e4LeBQQX8aNmjFxSrnRzCp0owBgH0B8SRsj1zmV1FxEtcp0iEh4OByb7YtmuP3-OBwkImNOhkTINvcLgbbDxpXB-ItO4ikr~4CQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 7
+          "rank": 4
         },
         {
           "id": 1148365,
@@ -374,7 +350,15 @@
           "title": "Matchbox the Movie",
           "year": 2026,
           "poster": "https://cdn.movieofthenight.com/show/24860509/poster/vertical/en/360.jpg?Expires=1845562070&Signature=PFyZgriMTcz-V57LdUHFROAc~vDRTUl2XflTkasInSrhgj54~HHObz~azAt3tVuuJr9YySr70D36UOUzlYrbPMEghRPnrKbGAyaUF1pEOIdnyCfbYzNC5RHxZbUR9FRPU0nHm~aJlCevr7rRbOp-eyko7InNwcV~tm~4YlmLAo3DqlmD8fNWPq6NE2WbQAW-9BTeZpkPA2mRA6-uU31YuS0L-0OdG0z7nPRIT7eFBAE5WDc5u2ntIq9a3mWYrdMDFofgK1GvdQ0B-LVjvlueNp-V~2~k-~vJZpIpURnxFWk9o7OR5dSh491ch8jF08pcq9WIXWWAdnFC4B~5viSV1Q__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 8
+          "rank": 5
+        },
+        {
+          "id": 51940,
+          "type": "movie",
+          "title": "Happy New Year, Charlie Brown",
+          "year": 1986,
+          "poster": "https://cdn.movieofthenight.com/show/63374/poster/vertical/en/360.jpg?Expires=1845172260&Signature=bL96W8iSM9Y4fqCKgTKlpReDUx8E1ApOL9k7oXDidKhX8vO49QVZrjy4YL0NOt9qlxNJMnMjXjwRCESCB3Gshic0x3bEub1ZMW8ADYQxTcdCI8g1HJguD8ynaqZSKReB6bM8RZdigf6HUTiHOc6lqi-aE~qfyrlHsvHl3rN0AP6MLJTS2OJtg10USAy7riJyp5mJ3uQ-qZW8bwLTpi~rEcPhtAckSv1Bdt6r8Sl1cIqy743vBxNk4CPSaDN52JyOzB~TsI-ominZcEVk3o3rmN2HK0ScnqlA4eswKzaGXutwZV-j~ETGXxPuvb5qx7ps8jZHMNSRD7s~GHXaXM6Kng__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "rank": 6
         },
         {
           "id": 1288069,
@@ -382,7 +366,7 @@
           "title": "Tenzing",
           "year": 2026,
           "poster": "https://cdn.movieofthenight.com/show/25482754/poster/vertical/en/360.jpg?Expires=1845561071&Signature=iOyErcLiDh~4R6Yv3snmEtc-1NYvksD~u5sZhKJJwSb05wppp7r2xRNYW5cKS-iq3PunNMAwAQ-pyV~R07fKYEUycfwBVVOltXcp3FkYrYkTUEXBtWgpfr4HMLBrlc6yPQdJ2k6Jxb9hS4ay1LqrO0PcaHJxbGzw~ht1ZM6FacNAcye6fye8JOuCveuDMG-4Kq~TsF2nE-upCBY8nC~N28ANx6Q2AlaWd3gRBzcwObtw9NN48~BOdEuLOFSV9~OTS7TjvdTB7ZgnRw7R2Dbl45biVdE~T3ThnYjrAk7G5m2BRSqXanv-cfW0A~Yx2cSoC7ExQdtj7QJi8DnF8sIz9A__&Key-Pair-Id=KK4HN3OO4AT5R",
-          "rank": 9
+          "rank": 7
         },
         {
           "id": 11036,
@@ -390,6 +374,22 @@
           "title": "The Notebook",
           "year": 2004,
           "poster": "https://cdn.movieofthenight.com/show/517/poster/vertical/en/360.jpg?Expires=1844942624&Signature=cEAk~oWhi0LD5RFYQwg8avQ~9grIQl24q7w7pR2XZrK4EEdfJzWv-pAyVQpYVamrgFrW78rM0NR0Jta-ylWc7Y~RZB7HPjj~MpZ4uNAofuBx0~tJmnhjpyYR8nuL1japPipq~OEhkuvCCPZ5L~2okkrHnZW8C3IUUi1-fc4g5stZMCapmbmiHMzjtyMEw9VJahL8mgZvnVccCl5hBM4qVyu7op0jsrRYk9G1N8VNMII7NbVzGOGClOt7IX3ZgQ4UG7wbres0OHOQb74Kgvbb0QFx0sM~RqaGvtWYJCTT5PnEjFovUL-uhHwaoWnGxCWbg4yUdqUO7Ise4s~MnbGQdQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "rank": 8
+        },
+        {
+          "id": 419704,
+          "type": "movie",
+          "title": "Ad Astra",
+          "year": 2019,
+          "poster": "https://cdn.movieofthenight.com/show/1814/poster/vertical/en/360.jpg?Expires=1845009181&Signature=em06AdkzC5f58ZI92pyyFLWMFtp~GNpu0YucjV3Lr3q9QK1YRJhZsvz4R5qWxDo3WjFVX5fM2rJpp2JpXLPjP5P8yXRYbtbotpG5CuhIkdtkpqGgZLM~BZgA8J6SelIyvqptBq1byqIJJXMW3zYT1igbL~J6Jw4gT0UXNT7Eu2aCQ7F03I9gD1wtyFE0fNURVxMSsTy~YKDlbuoiXd4PHaa0krWC6JtBck7HtVtE30xaOYRekX-uUQ1hGYxReC261zlWXt2j2WxOUWQ8WGX5bAeIIS~A6KifeROrxWjl15ZPgCHHVng8Jth2-JfIWymWEZ5knPXgIPcOv3ljLN5bRw__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "rank": 9
+        },
+        {
+          "id": 12133,
+          "type": "movie",
+          "title": "Step Brothers",
+          "year": 2008,
+          "poster": "https://cdn.movieofthenight.com/show/1321/poster/vertical/en/360.jpg?Expires=1844942431&Signature=VYJ7BPWi4EGZvHpVWuWldrAiVaGEC3d7pQKZY3j20yBBJzbcbTNz~nCiJCfAV3X41Qs194opEehoTf82BbxgAuzR4X0~q-~rvMtP0gAxFNcgOEP5dg62GsxxWX9ozLQq4tile0FwM7bqLIacJ4YEB3Q0VtlMBPU5HuTAlz4kVRI5tD~yWm6W8x~kQSqQDb3VO0hGH3goOiO-2BSTf9DAaqEhJDr8fFeUzWyKMeXiCnM-xCnWp7cgfAV-R55xYd4y3mjaJU-SzAO7-74zdkIWVwvP2TIliFzOoiKXNXcYXkbC6v6M~VCncY9GJpVEh0ev6~KPod1RC~1ufIDMCTQKuA__&Key-Pair-Id=KK4HN3OO4AT5R",
           "rank": 10
         }
       ],
@@ -467,11 +467,11 @@
           "rank": 9
         },
         {
-          "id": 108181,
+          "id": 270476,
           "type": "series",
-          "title": "Imperfect Women",
+          "title": "Widow's Bay",
           "year": 2026,
-          "poster": "https://cdn.movieofthenight.com/show/24602284/poster/vertical/en/360.jpg?Expires=1844986259&Signature=YJBq8-NFPIPjpIdMl3bgQvEPG27tfJnWQavZ27~blRifi1YAHM6Qb3ZWGDtER741hNgWgR0jbBzzSyDxqOuVMAXVO86rF1ej5TPnv8KGpEXnHx8AgBkA7BBX0au8KYIF0JT8ebsPXpbkwXWKsrQYO48QnhJD7rA6PezmGI7zRPjghLf1nv7k7B5rJk710pH~HeU3zrjHQOtl0x818IMfP-BG9XHgOe2E7W5zngXB1PbrTC0ui6rFgYiOMTQeBeWhuhTjuglpGgRuWGTZXt5E0WVJmwiULW~y4wIDBARchHputx71ZEJZYEGsrVjZWPaERxz3bGVgfIL7-0Pcdv6uNw__&Key-Pair-Id=KK4HN3OO4AT5R",
+          "poster": "https://cdn.movieofthenight.com/show/24602230/poster/vertical/en/360.jpg?Expires=1844942373&Signature=EPuKfymXyPzmbc4vlOfPrEkt9YsXmZmAyq6eK1fA8LNcrVJSUz3rgNRxl~TnTztFKhlwywi6HW3iIud7y7XiB5NH92AocfGGj0Ad5Vpxgdcz-RA5cC~JIZ36MZt31NGp5eoPUHVRRqqPCoP3GC9UZw-B4OnaikZKBZ8yHZwBFyoUmIYNDmdx-5~erR5Ln-CppbB2252I~UwVBkxdLhC8kZTb5CwHPYBnHhtm1OApwMyVvYyeqZhu0cNBRtgw2AjePWOBZDxi2LlI5ViDcT9o~bu1kOOXLw1EReoY2L1~9gjf8CRElliK8FXsdWLET89~fYvQlzVuoLcWG-oh3wnOIA__&Key-Pair-Id=KK4HN3OO4AT5R",
           "rank": 10
         }
       ]
